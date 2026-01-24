@@ -1,12 +1,2 @@
----
-permalink: /robots.txt
-# The robots rules
----
-
 User-agent: *
-
-Disallow: /norobots/
-
-Sitemap: https://nona99.github.io/sitemap.xml
-Sitemap: https://nona99.github.io/ja/sitemap.xml
-Sitemap: https://nona99.github.io/zh/sitemap.xml
+Disallow: /
